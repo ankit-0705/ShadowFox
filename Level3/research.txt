@@ -1,13 +1,13 @@
 Research Questions:-
 
 1. Can GPT-2 maintain context?
-=> Average relevance is high. Coherence decreases for longer outputs. RQ2
+=> Average relevance is high. Coherence decreases for longer outputs.
 
 2. Is GPT-2 creative?
-=> Story prompts received the highest creativity score. Informational prompts produced repetitive responses. RQ3
+=> Story prompts received the highest creativity score. Informational prompts produced repetitive responses.
 
 3. Is GPT-2 factually reliable?
-=> Lowest average score. Several outputs contained hallucinations. RQ4
+=> Lowest average score. Several outputs contained hallucinations.
 
 4. Does prompt type affect quality?
 => Fiction prompts performed better. Open-ended factual prompts were weaker. Step 11: Strengths and Limitations
