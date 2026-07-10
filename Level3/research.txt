@@ -1,0 +1,27 @@
+Research Questions:-
+
+1. Can GPT-2 maintain context?
+=> Average relevance is high. Coherence decreases for longer outputs. RQ2
+
+2. Is GPT-2 creative?
+=> Story prompts received the highest creativity score. Informational prompts produced repetitive responses. RQ3
+
+3. Is GPT-2 factually reliable?
+=> Lowest average score. Several outputs contained hallucinations. RQ4
+
+4. Does prompt type affect quality?
+=> Fiction prompts performed better. Open-ended factual prompts were weaker. Step 11: Strengths and Limitations
+
+
+Tabular Representation of Strengths & Limitations:-
+
+   Strengths	                           Limitations
+
+1. Fluent grammar	                    1. Hallucinates facts
+2. Understands prompt context	        2. Repeats phrases
+3. Strong creative writing	            3. Drifts off topic
+4. Easy to use	                        4. Weak long-term coherence
+
+Conclusion:-
+
+Grammar achieved the highest average score, indicating that GPT-2 generally produces fluent text. Factual accuracy received the lowest average score, highlighting the model's tendency to generate unsupported or incorrect information. Creative writing prompts showed stronger performance than factual or informational prompts. These findings illustrate both the strengths and limitations of transformer-based language models and reinforce the importance of human oversight when using them for knowledge-intensive tasks.
